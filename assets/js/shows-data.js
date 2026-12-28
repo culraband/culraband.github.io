@@ -148,7 +148,7 @@ const showsData = [
     },
     {
         id: 'dcf-dpa-2027-04-17',
-        date: '2026-04-17',
+        date: '2027-04-17',
         venue: 'Dills Celtic Fest',
         city: 'Dillsburg',
         state: 'PA',
