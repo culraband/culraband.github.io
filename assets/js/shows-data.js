@@ -154,7 +154,7 @@ const showsData = [
         state: 'PA',
         country: 'US',
         time: '1:45 PM',
-        description: "Excited to be returning to this festival for our 3rd straight appearance!",
+        description: 'Excited to be returning to this festival for our 3rd straight appearance!',
         detailsUrl: 'https://dillscelticfest.com/entertainment-schedule',
         featured: true
     },
@@ -166,7 +166,7 @@ const showsData = [
         state: 'PA',
         country: 'US',
         time: '',
-        description: "Looking forward to returning to the Penn-Mar Irish Festival this Summer!",
+        description: 'Looking forward to returning to the Penn-Mar Irish Festival this Summer!',
         detailsUrl: 'https://pennmaririshfestival.com/',
         featured: true
     }
