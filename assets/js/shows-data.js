@@ -133,6 +133,39 @@ const showsData = [
         time: '',
         description: 'Looking forward to performing at the 39th annual Celtic Classic in Bethlehem, PA on both Saturday and Sunday.',
         detailsUrl: 'https://celticfest.org/sunday-schedule/'
+    },
+    {
+        id: 'tob-gfva-2027-02-21',
+        date: '2027-02-21',
+        venue: 'The Old Brogue',
+        city: 'Great Falls',
+        state: 'VA',
+        country: 'US',
+        time: '4:30-6:00 PM & 6:30-8:00 PM',
+        description: 'A intimate, cozy listening experience in a pub snuggery. Dinner and drinks service available. Choose from 2 available seating times.', 
+        detailsUrl: 'https://oldbrogue.com/celtic-concert-series-winter-2027'
+    },
+    {
+        id: 'dcf-dpa-2027-04-17',
+        date: '2026-04-17',
+        venue: 'Dills Celtic Fest',
+        city: 'Dillsburg',
+        state: 'PA',
+        country: 'US',
+        time: '1:45 PM',
+        description: "Excited to be returning to this festival for our 3rd straight appearance!",
+        detailsUrl: 'https://dillscelticfest.com/entertainment-schedule',
+    },
+    {
+        id: 'pmf-ypa-2027-06-19',
+        date: '2027-06-19',
+        venue: 'Penn-Mar Irish Festival',
+        city: 'Glen Rock',
+        state: 'PA',
+        country: 'US',
+        time: '',
+        description: "Looking forward to returning to the Penn-Mar Irish Festival this Summer!",
+        detailsUrl: 'https://pennmaririshfestival.com/',
     }
 
 ];
